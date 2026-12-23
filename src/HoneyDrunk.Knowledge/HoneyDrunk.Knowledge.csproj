@@ -9,7 +9,7 @@
   <ItemGroup>
     <PackageReference Include="HoneyDrunk.Standards" Version="0.4.4" PrivateAssets="all" />
     <PackageReference Include="HoneyDrunk.Kernel.Abstractions" Version="0.8.2" />
-    <PackageReference Include="HoneyDrunk.AI.Abstractions" Version="0.3.0" />
+    <PackageReference Include="HoneyDrunk.AI.Abstractions" Version="0.5.0" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="HoneyDrunk.Knowledge.Tests" />
